@@ -27,7 +27,7 @@ const reveal = new IntersectionObserver((entries) => entries.forEach(({ target, 
 $$('.reveal').forEach((el) => reveal.observe(el));
 
 // Typing effect
-const roles = ['Software Engineer', 'Full-Stack Developer', 'IT Undergraduate', 'Payments Integration Builder'];
+const roles = ['Software Engineer', 'Full-Stack Developer', 'IT Undergraduate'];
 if (!calm) {
   const out = $('#typed');
   let role = 0, length = roles[0].length, step = -1;
