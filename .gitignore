@@ -1,0 +1,6 @@
+# Publish only the website and project notes
+/*
+!/.gitignore
+!/README.md
+!/netlify.toml
+!/site/
